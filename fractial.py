@@ -52,7 +52,6 @@ def gambar_mandelbrot(pusat_x=-0.5, pusat_y=0.0, lebar_area=3.0,
     data = hitung_mandelbrot(resolusi, int(resolusi / aspek),
                               x_min, x_max, y_min, y_max, max_iter)
 
-    # Efek smooth coloring biar transisi warnanya lebih halus
     data_halus = np.sqrt(data / data.max())
 
     plt.figure(figsize=(12, 9), facecolor="black")
